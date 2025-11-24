@@ -1,0 +1,5 @@
+POSTGRES_DB = "student_db"
+POSTGRES_USER = "postgres"
+POSTGRES_PASSWORD = "p123456"
+POSTGRES_HOST = "localhost"
+POSTGRES_PORT = 5432
